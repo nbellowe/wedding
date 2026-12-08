@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140">
+  <defs><path id="ring" d="M 15,70 A 55,55 0 1,1 125,70 A 55,55 0 1,1 15,70"/></defs>
+  <g fill="none" stroke="#335e50">
+    <circle cx="70" cy="70" r="67" stroke-width="2"/>
+    <circle cx="70" cy="70" r="48"/>
+    <path d="m34 61 69-16 M69 53v18l-9 5v11q0 4 4 4h18q4 0 4-4V76 M58 82h28" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g fill="#335e50" font-family="Georgia,serif" text-anchor="middle">
+    <text font-size="11" letter-spacing="2"><textPath href="#ring" startOffset="25%">COPPER MOUNTAIN</textPath></text>
+    <text x="70" y="107" font-size="13" font-style="italic">T &amp; N</text>
+    <text x="70" y="125" font-size="8" letter-spacing="1.4">COLORADO</text>
+  </g>
+</svg>

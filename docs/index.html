@@ -4,51 +4,79 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <meta name="description" content="Ceremony, lodging, and RSVP for Tanya and Nathan’s wedding at Copper Mountain on June 19, 2027.">
-  <title>Tanya &amp; Nathan’s Wedding</title>
+  <meta name="theme-color" content="#203e35">
+  <meta name="description" content="A local preview of Tanya and Nathan’s mountain wedding postcard.">
+  <title>Postcards from Copper · Tanya &amp; Nathan</title>
   <link rel="stylesheet" href="wedding.css">
+  <script src="postcard.js" defer></script>
+  <link rel="stylesheet" href="navigation.css">
 </head>
-<body>
-  <header class="site-header">
-    <a href="#top" class="wordmark">Tanya &amp; Nathan</a>
-    <nav aria-label="Wedding">
-      <a href="#ceremony">Ceremony</a>
-      <a href="#stay">Stay at Copper</a>
-      <a href="https://slime-celestite-ae3.notion.site/430b38548e7381e49b57e56af910f3b8?pvs=105">RSVP</a>
-    </nav>
-  </header>
-  <main id="top">
-    <section class="hero" aria-labelledby="welcome">
+<body id="top">
+  <a class="skip" href="#main">Skip to postcard</a>
+  <header class="mast"><div class="wrap mast-inner"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">tn</span> Tanya &amp; Nathan</a><nav aria-label="Wedding"><a href="index.html" aria-current="page">Home</a><a href="travel.html">Travel</a><a href="things-to-do.html">Things to do</a><a href="gallery.html">Photo gallery</a><a href="index.html#rsvp">RSVP</a></nav></div></header>
+  <main id="main">
+    <section class="hero wrap" data-postcard aria-labelledby="cover-title">
       <div class="hero-copy">
-        <p class="eyebrow">We’re getting married</p>
-        <h1 id="welcome">Tanya <em>&amp;</em> Nathan</h1>
-        <p><time datetime="2027-06-19">June 19, 2027</time><br>Copper Mountain, Colorado</p>
-        <a class="button" href="https://slime-celestite-ae3.notion.site/430b38548e7381e49b57e56af910f3b8?pvs=105">RSVP</a>
+        <p class="kicker"><span class="line"></span> A mountain wedding</p>
+        <h1 id="cover-title">Postcards<br><em>from Copper.</em></h1>
+        <p class="date"><time datetime="2027-06-19">June 19, 2027</time> <span>·</span> Copper Mountain, CO</p>
+        <p class="status">Tentative date and venue</p>
+        <button class="action note-toggle" data-flip data-front-label="See postcard front" type="button" aria-expanded="false" aria-controls="note" hidden><span data-label>A note from us</span> <span aria-hidden="true">↻</span></button>
       </div>
-      <img src="images/tanya-ai-1.webp" width="1600" height="900" alt="Tanya, Nathan and their pets ride a chairlift through snowy mountains.">
+      <div class="mail">
+        <div class="card-stage">
+        <div class="card-turn">
+          <div class="card-face" data-front id="front">
+            <img id="cover-image" class="cover-image" src="images/tanya-ai-1.webp" width="1600" height="900" alt="Illustration of Tanya, Nathan, two cats and a dog on a snowy chairlift." fetchpriority="high">
+            <p class="printline"><span id="edition">The chairlift edition</span><span>Copper Mtn., Colo.</span></p>
+          </div>
+          <div id="note" class="card-face note" data-back>
+            <div class="letter-head"><span>Post card</span><span class="postage"><img class="copper-mark" src="images/copper-postmark.svg" width="94" height="94" alt=""><img class="stamp" src="images/sample-portrait.webp" alt="AI sample engagement portrait." loading="lazy"></span></div>
+            <p>Dear family &amp; friends,</p>
+            <p>Picture a chairlift full of the people we love. That’s what we have in mind for this weekend. We can’t wait to ride up together.</p>
+            <p class="signed">Tanya &amp; Nathan</p>
+            <small>Sample note &amp; AI portrait · Invitation to follow</small>
+          </div>
+        </div>
+        </div>
+      </div>
     </section>
-    <section id="ceremony" class="detail" aria-labelledby="ceremony-title">
+    <div class="dispatch"><div class="wrap dispatch-inner"><span class="post-icon" aria-hidden="true">✉</span><span>From the Colorado Rockies</span><span class="dispatch-line"></span><span>Summer 2027</span></div></div>
+    <section class="weekend wrap" id="weekend" aria-labelledby="weekend-title">
       <div>
-        <h2 id="ceremony-title">The ceremony</h2>
-        <p><time datetime="2027-06-19">Saturday, June 19, 2027</time><br>Aerie at Copper Mountain, Colorado</p>
-        <p class="note">Ceremony time and arrival details to follow.</p>
+        <p class="kicker">The weekend</p>
+        <h2 id="weekend-title">Up on the <em>mountain.</em></h2>
+        <p class="lead">We’re planning a June ceremony at Aerie at Copper Mountain. We’ll share the date and ceremony time here once they’re confirmed.</p>
+        <ul class="guest-pages">
+          <li><a href="travel.html">Travel <span aria-hidden="true">↗</span></a><small>Getting to Copper, lodging and arrival details</small></li>
+          <li><a href="things-to-do.html">Things to do <span aria-hidden="true">↗</span></a><small>Around the mountain in your free time</small></li>
+          <li><a href="gallery.html">Photo gallery <span aria-hidden="true">↗</span></a><small>Mountain snapshots and the four-legged lift crew</small></li>
+        </ul>
       </div>
-      <img src="images/tanya-ai-2.webp" width="1600" height="900" alt="Tanya and Nathan stand under a wedding arch beside their camper van." loading="lazy">
+      <figure class="travel-snap"><img src="images/sample-summer.webp" alt="Sample photograph of a summer alpine landscape." loading="lazy"><figcaption>A little summer mountain air <small>AI sample photograph</small></figcaption></figure>
     </section>
-    <section id="stay" class="stay" aria-labelledby="stay-title">
-      <h2 id="stay-title">Stay at Copper</h2>
-      <p><strong>All wedding guests need to stay overnight at Copper Mountain.</strong> You’re welcome to stay Friday and Saturday nights, or make a longer trip of it.</p>
-      <p>Copper Mountain is at high altitude. If you’re coming from a lower elevation, consider spending a night in Denver before heading up to Copper so you have time to adjust. Drink water regularly and take it easy when you arrive.</p>
-    </section>
-    <section id="rsvp" class="detail rsvp" aria-labelledby="rsvp-title">
-      <div>
-        <h2 id="rsvp-title">RSVP</h2>
-        <p>Please send one reply per household. We’ll ask for your household name, who’s attending, and any dietary needs.</p>
-        <a class="button" href="https://slime-celestite-ae3.notion.site/430b38548e7381e49b57e56af910f3b8?pvs=105">Open RSVP form</a>
+    <section id="our-story" class="memory-section wrap" data-postcard aria-labelledby="memory-title">
+      <div><p class="kicker">From the camera roll</p>
+        <h2 id="memory-title">One afternoon,<br><em>two memories.</em></h2>
+        <button class="action" data-flip data-front-label="See the photograph" type="button" aria-controls="memories" aria-expanded="false" hidden><span data-label>Read the memories</span> <span aria-hidden="true">↻</span></button>
       </div>
-      <img src="images/tanya-ai-3.webp" width="1600" height="1200" alt="Tanya and Nathan raise their glasses beside a wedding cake and their pets." loading="lazy">
+      <div class="card-stage">
+        <div class="card-turn">
+        <div class="card-face" data-front>
+          <img class="memory-photo" src="images/sample-portrait.webp" width="1440" height="960" loading="lazy" alt="An AI sample photograph of a couple walking through a mountain meadow.">
+          <p class="printline">AI sample photograph</p>
+        </div>
+        <div class="card-face memory-back" id="memories" data-back>
+          <img class="copper-mark" src="images/copper-postmark.svg" width="94" height="94" alt="">
+          <p class="kicker">Sample memories</p>
+          <p><strong>Tanya</strong> I remember the light on the grass. Every time we rounded a bend I asked for one more picture.</p>
+          <p><strong>Nathan</strong> I remember balancing the phone on my jacket and running back before the timer went off.</p>
+        </div>
+        </div>
+      </div>
     </section>
+    <section id="rsvp" class="reply wrap"><div><p class="kicker">The reply card</p><h2>Invitation <em>to follow.</em></h2></div><div><p>When invitations go out, we’ll ask for one reply per household, including who can join us and any dietary needs.</p><p class="status">RSVP opens with the invitation.</p></div></section>
   </main>
-  <footer>Tanya &amp; Nathan</footer>
+  <footer><div class="wrap footer-inner"><a class="brand" href="#top">Tanya &amp; Nathan</a><span>Local design preview</span><nav aria-label="Cover previews"><a href="?cover=illustrated" id="illustrated-link">Illustrated cover</a><a href="?cover=photo" id="photo-link">Photo cover</a></nav></div></footer>
 </body>
 </html>

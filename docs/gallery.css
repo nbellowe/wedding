@@ -1,0 +1,33 @@
+.album { max-width: 70rem; }
+.album-opening, .album-view { display: grid; grid-template-columns: .76fr 1.24fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; padding-block: clamp(2.5rem, 6vw, 5rem); }
+.album-opening h1 { max-width: 6ch; }
+.album-opening .status { margin-top: 1rem; max-width: 32ch; }
+.album-print { background: var(--white); padding: clamp(.4rem, .75vw, .7rem); border: 1px solid #d2c9b3; box-shadow: .14rem .2rem .4rem #39381613; }
+.album-print figcaption { padding: .65rem .35rem .25rem; font-style: italic; }
+.album-photo { display: block; cursor: zoom-in; }
+.album-photo img { width: 100%; height: auto; }
+.album-view, .album-spread { border-top: 1px solid var(--rule); }
+.album-view { grid-template-columns: 1.24fr .76fr; }
+.album-view .album-print { grid-column: 1; grid-row: 1; }
+.album-view > div { grid-column: 2; }
+.album-view h2 { max-width: 11ch; }
+.album-spread { padding-block: clamp(2.4rem, 5vw, 4rem); }
+.album-spread h2 { margin-top: 0; }
+.album-grid { display: grid; gap: clamp(.8rem, 2vw, 1.6rem); grid-template-columns: repeat(3,minmax(0,1fr)); align-items: start; }
+.album-art img { aspect-ratio: 4/3; object-fit: contain; background: #efeadd; }
+.album-dialog { padding: 0; width: min(60rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); border: 1px solid var(--rule); background: var(--white); color: var(--ink); }
+.album-dialog::backdrop { background: #10251ef2; }
+body:has(.album-dialog[open]) { overflow: hidden; }
+.album-viewer { padding: clamp(.75rem, 2vw, 1.4rem); }
+.viewer-head, .viewer-caption, .viewer-controls { display: flex; align-items: center; justify-content: space-between; gap: .65rem; }
+.viewer-head { margin-bottom: .65rem; font: 600 .9rem var(--sans); }
+.viewer-caption { margin-top: .7rem; }
+.album-dialog button { color: var(--ink); background: var(--paper); border: 1px solid var(--rule); min-width: 44px; min-height: 44px; padding: .35rem .8rem; }
+#viewer-photo { height: min(60vw, 66dvh); object-fit: contain; background: #ede8dc; }
+@media (max-width: 700px) {
+  .album-opening, .album-view { display: block; }
+  .album-opening h1, .album-view h2 { max-width: none; }
+  .album-opening .album-print, .album-view .album-print { margin-top: 1.4rem; }
+  .album-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .album-print figcaption { font-size: .93rem; }
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Photo gallery · Tanya &amp; Nathan</title>
+  <link rel="stylesheet" href="wedding.css">
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to gallery</a>
+  <header class="mast"><div class="wrap mast-inner"><a class="brand" href="index.html">Tanya &amp; Nathan</a></div></header>
+  <main id="main" class="album wrap">
+    <section class="album-opening" aria-labelledby="gallery-title">
+      <div>
+        <p class="kicker">The photo album</p>
+        <h1 id="gallery-title">Through <em>our lens.</em></h1>
+        <p class="lead">Mountain afternoons, three furry passengers, and Tanya’s illustrated postcards.</p>
+        <p class="status">Preview album · The photographs are AI stand-ins for our camera roll.</p>
+      </div>
+      <figure class="album-print">
+          <a class="album-photo" href="images/sample-portrait.webp" aria-label="Enlarge A walk at golden hour">
+            <img src="images/sample-portrait.webp" width="1440" height="960" alt="Sample photograph of a couple walking together through an alpine meadow." loading="eager">
+          </a>
+          <figcaption>A walk at golden hour</figcaption>
+        </figure>
+    </section>
+    <section class="album-view" aria-labelledby="mountains-title">
+      <div><h2 id="mountains-title">Up in the <em>mountains.</em></h2></div>
+      <figure class="album-print">
+          <a class="album-photo" href="images/sample-summer.webp" aria-label="Enlarge The long way through the meadow">
+            <img src="images/sample-summer.webp" width="1440" height="960" alt="Sample photograph of a mountain trail winding through wildflowers." loading="lazy">
+          </a>
+          <figcaption>The long way through the meadow</figcaption>
+        </figure>
+    </section>
+    <section class="album-spread" aria-labelledby="crew-title">
+      <h2 id="crew-title">The lift <em>crew.</em></h2>
+      <div class="album-grid">
+        <figure class="album-print">
+          <a class="album-photo" href="images/sample-cat-1.webp" aria-label="Enlarge The window seat">
+            <img src="images/sample-cat-1.webp" width="600" height="600" alt="Sample portrait of a brown tabby cat." loading="lazy">
+          </a>
+          <figcaption>The window seat</figcaption>
+        </figure>
+        <figure class="album-print">
+          <a class="album-photo" href="images/sample-dog.webp" aria-label="Enlarge The middle seat">
+            <img src="images/sample-dog.webp" width="600" height="600" alt="Sample portrait of a black-and-white dog." loading="lazy">
+          </a>
+          <figcaption>The middle seat</figcaption>
+        </figure>
+        <figure class="album-print">
+          <a class="album-photo" href="images/sample-cat-2.webp" aria-label="Enlarge The lookout">
+            <img src="images/sample-cat-2.webp" width="600" height="600" alt="Sample portrait of a silver tabby cat." loading="lazy">
+          </a>
+          <figcaption>The lookout</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="album-spread" aria-labelledby="art-title">
+      <h2 id="art-title">Tanya’s <em>postcards.</em></h2>
+      <div class="album-grid album-art">
+        <figure class="album-print">
+          <a class="album-photo" href="images/tanya-ai-1.webp" aria-label="Enlarge Room for five">
+            <img src="images/tanya-ai-1.webp" width="1600" height="900" alt="Illustration of Tanya, Nathan and their pets riding a chairlift." loading="lazy">
+          </a>
+          <figcaption>Room for five</figcaption>
+        </figure>
+        <figure class="album-print">
+          <a class="album-photo" href="images/tanya-ai-2.webp" aria-label="Enlarge By the camper">
+            <img src="images/tanya-ai-2.webp" width="1600" height="900" alt="Illustration of Tanya and Nathan under a wedding arch beside a camper." loading="lazy">
+          </a>
+          <figcaption>By the camper</figcaption>
+        </figure>
+        <figure class="album-print">
+          <a class="album-photo" href="images/tanya-ai-3.webp" aria-label="Enlarge A toast">
+            <img src="images/tanya-ai-3.webp" width="1600" height="1200" alt="Illustration of a wedding toast with the couple and pets beside a cake." loading="lazy">
+          </a>
+          <figcaption>A toast</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <dialog class="album-dialog" aria-labelledby="viewer-title">
+    <div class="album-viewer">
+      <div class="viewer-head"><span id="viewer-title">Photo gallery</span><button type="button" id="viewer-close" autofocus>Close <span aria-hidden="true">×</span></button></div>
+      <img id="viewer-photo" alt="">
+      <div class="viewer-caption">
+        <p id="viewer-caption" aria-live="polite"></p>
+        <div class="viewer-controls"><button id="viewer-prev" aria-label="Previous image" type="button">←</button><button id="viewer-next" aria-label="Next image" type="button">→</button></div>
+      </div>
+    </div>
+  </dialog>
+  <footer><div class="wrap footer-inner"><a class="brand" href="index.html">Tanya &amp; Nathan</a><span>Local design preview</span></div></footer>
+</body>
+</html>

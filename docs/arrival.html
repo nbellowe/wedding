@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Arrival card · Tanya &amp; Nathan</title>
+  <link rel="stylesheet" href="wedding.css">
+  <style>
+    @media print {
+      @page { margin: 12mm; }
+      .arrival-page .arrival-card nav { display: none; }
+      .arrival-page .arrival-card { break-inside: avoid; box-shadow: none; margin: 0; }
+    }
+  </style>
+</head>
+<body class="arrival-page">
+  <main class="arrival-card">
+    <img class="copper-mark" src="images/copper-postmark.svg" width="94" height="94" alt="">
+    <p class="kicker">Tanya &amp; Nathan · Guest guide</p>
+    <h1>Arrival <em>card.</em></h1>
+    <p class="lead">Copper Mountain, Colorado</p>
+    <p class="status">Preview · Date and route awaiting confirmation</p>
+    <dl>
+      <dt>When to arrive</dt>
+      <dd>The proposed ceremony is Saturday, June 19, 2027 at Aerie. Arrival and ceremony times will appear here once confirmed.</dd>
+      <dt>Meeting point &amp; parking</dt>
+      <dd>Meeting point, parking and drop-off details to follow.</dd>
+      <dt>Accessible arrival</dt>
+      <dd>Step-free route and assistance contact to follow.</dd>
+      <dt>Return trip</dt>
+      <dd>Mountain transport and return times to follow.</dd>
+      <dt>Weather and day-of help</dt>
+      <dd>Backup arrangements and a day-of contact to follow.</dd>
+    </dl>
+    <nav aria-label="Arrival card actions">
+      <button type="button" class="action" id="print-card" hidden>Print or save as PDF</button>
+      <a href="travel.html">Back to travel</a>
+    </nav>
+  </main>
+  <script>
+    const printButton = document.getElementById('print-card');
+    printButton.hidden = false;
+    printButton.addEventListener('click', () => window.print());
+  </script>
+</body>
+</html>
